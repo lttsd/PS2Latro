@@ -1,0 +1,256 @@
+Planet Merchant	Planet Merchant
+Challenge Deck	Baraja de desafío
+Gold Stake	Pozo dorado
+Not Discovered	No descubierta
+Bonus Card	Carta bonus
+Glass Card	Carta de cristal
+Lucky Card	Carta de suerte
+Wild Card	Carta comodín
+Polychrome	Policromada
+Flush five	Quintilla de color
+High card	Carta alta
+Straight flush	Escalera de color
+Spades	Picas
+Locked	Bloqueado
+Rare	Raro
+Uncommon	Poco común
+Small Blind gives no reward	Ciega chica sin premio
+Scores scale faster	Puntos suben más rápido
+Eternal Jokers	Comodines Eternos
+Scores scale even faster	Puntos suben aún más
+Perishable Jokers	Comodines Perecederos
+Rental Jokers	Comodines con Alquiler
+Purple	Morado
+Gold	Dorado
+#3+%d#- chips	#3+%d#- fichas
+#3+%d#- extra chips	#3+%d#- fichas extra
+#5Gold Seal#-: earn #5$3#-	#5Sello dorado#-: gana #5$3#-
+#5Red Seal#-: retrigger card	#5Sello rojo#-: repite la carta
+#5Blue Seal#-: creates Planet	#5Sello azul#-: crea un Planeta
+#5Purple Seal#-: discard for Tarot	#5Sello morado#-: al descartar, Tarot
+#5Eternal#-: can't sell or destroy	#5Eterno#-: no se vende ni destruye
+#5Perishable#-: %d rounds left	#5Perecedero#-: %d rondas
+#5Perishable#-: debuffed	#5Perecedero#-: debilitado
+#5Rental#-: pay $3 each round	#5Alquiler#-: paga $3 cada ronda
+#5Pinned#-: stays on the left	#5Fijado#-: se queda a la izquierda
+Used to win on #5%s#- Stake	Ganado en el pozo #5%s#-
+[lvl.%d] Level Up	[nv.%d] Subir de nivel
+#2+%d#- Mult and	#2+%d#- multi y
+Rank	Valor
+Score at least	Puntúa al menos
+Round Score	Puntos de ronda
+Level %d	Nivel %d
+Cash Out: $%d	Cobrar: $%d
+Remaining hands ($1 each)	Manos restantes ($1 c/u)
+Interest	Interés
+Choose 2	Elige 2
+Choose 1	Elige 1
+GAME OVER	FIN DEL JUEGO
+Defeated by	Derrotado por
+Rerolls	Cambios
+Ante Reached	Apuesta alcanzada
+New Run	Nueva partida
+Close (O)	Cerrar (O)
+Reward $%d	Premio $%d
+No reward	Sin premio
+Reroll $10	Cambiar $10
+Full	Completa
+Effective	Efectiva
+Close	Cerrar
+Lvl.	Nv.
+Save	Guardar
+Save & Quit	Guardar y salir
+Settings	Ajustes
+Music Vol	Vol. música
+SFX Vol	Vol. efectos
+Card Motion	Movimiento de cartas
+Debug Tools	Herramientas de depuración
+Score Speed	Velocidad de puntos
+Ante Scaling	Escala de apuesta
+Cursor	Cursor
+Screen	Pantalla
+Stake Stickers	Pegatinas de apuesta
+Mouse	Ratón
+Square	Cuadrado
+Fill	Rellenar
+Language	Idioma
+PS2 port	Port para PS2
+Locked challenges	Desafíos bloqueados
+Win with 5 different Decks	Gana con 5 mazos distintos
+Complete more challenges to unlock this one	Completa más desafíos para desbloquearlo
++1 hand	+1 mano
+extra #5$10#-	#5$10#- extra
+#5$2#- per remaining #3Hand#-	#5$2#- por #3mano#- restante
+#5$1#- per remaining #2Discard#-	#5$1#- por #2descarte#- restante
+#3-1#- hand	#3-1#- mano
+Start with the	Empieza con el
+of #6The Fool	de #6The Fool
+#7Telescope	#7Telescope
+#6Spectral#- cards may appear	Las cartas #6espectrales#- pueden
+start with #6Hex	comienza con #6Hex
+Start with no	Comienza sin ninguna
+#5Face#- cards in	carta de #5figura#- en
+Start with #526#- Spades	Comienza con #526#- espadas
+and #526#- Hearts in	y #526#- corazones en
+the deck	la baraja
+Start with the vouchers	Comienza con los vales
+#6Tarot Merchant#-, #7Planet	#6Tarot Merchant#-, #7Planet
+#7Merchant#- and #5Overstock	#7Merchant#- y #5Overstock
+After defeating each	Tras derrotar cada
+Boss Blind, gain a #5Double Tag	ciega jefe, ganas una #5Double Tag
+#2(not yet available)	#2(aún no disponible)
+Balance #3Chips#- and #2Mult	Equilibra #3fichas#- y #2mult
+in deck are randomized	de la baraja son aleatorios
+Unlocked from the start	Desbloqueada desde el inicio
+Discover 20 items	Descubre 20 objetos
+Discover 50 items	Descubre 50 objetos
+Discover 75 items	Descubre 75 objetos
+Discover 100 items	Descubre 100 objetos
+Win with the Red Deck	Gana con la Baraja roja
+Win with the Blue Deck	Gana con la Baraja azul
+Win with the Yellow Deck	Gana con la Baraja amarilla
+Win with the Green Deck	Gana con la Baraja verde
+Win with the Black Deck	Gana con la Baraja negra
+Win on Red Stake	Gana en pozo rojo
+Win on Green Stake	Gana en pozo verde
+Win on Black Stake	Gana en pozo negro
+Win on Blue Stake	Gana en pozo azul
+Win on Orange Stake	Gana en pozo naranja
+New Run 	Nueva partida 
+No saved run	No hay partida
+Challenge	Desafío
+Unlocked	Desbloqueado
+Items %d/20	Objetos %d/20
+Items %d/50	Objetos %d/50
+Items %d/75	Objetos %d/75
+Items %d/100	Objetos %d/100
+Red win %d/1	Victoria roja %d/1
+Blue win %d/1	Victoria azul %d/1
+Yellow win %d/1	Victoria amarilla %d/1
+Green win %d/1	Victoria verde %d/1
+Black win %d/1	Victoria negra %d/1
+Stake %d/2	Apuesta %d/2
+Stake %d/3	Apuesta %d/3
+Stake %d/4	Apuesta %d/4
+Stake %d/5	Apuesta %d/5
+Stake %d/7	Apuesta %d/7
+Choose Deck	Elige baraja
+Items %d	Objetos %d
+X Start  O Back	X Empezar  O Atrás
+Read text	Leer texto
+Tarots	Tarots
+Discovered %d/%d	Descubiertos %d/%d
+Page %d/%d	Página %d/%d
+L1/R1 category	L1/R1 categoría
+this card in an	esta carta en una
+unseeded run to	partida sin semilla para
+learn what it does	saber qué hace
+Joker unlocked: %s	Comodín desbloqueado: %s
+English	English
+Español	Español
+Standard	Estándar
+Tag	Etiqueta
+#3+1#- hand	#3+1#- mano
+#6Spectral#- cards can	Cartas #6espectrales#- pueden
+gain 1 #5Double Tag	gana 1 #5Double Tag
+when scoring each hand	al puntuar cada mano
+in the deck are	palos de la baraja
+No Blind gives money	Ninguna ciega da dinero
+Small and Big Blinds give no money	Las ciegas chica y grande no dan dinero
+Each purchase raises prices by $1	Cada compra sube $1 los precios
+Starting money: $%d	Dinero inicial: $%d
+Hands: %d	Manos: %d
+Discards: %d	Descartes: %d
+Start with: %d %s	Empiezas con: %d %s
+Start with: %s%s%s	Empiezas con: %s%s%s
+Start with: %s	Empiezas con: %s
+Starting voucher: %s	Vale inicial: %s
+Banned: %s	Prohibido: %s
+%s of %s	%s de %s
+#d#1Bonus Card#-	#d#1Carta adicional#-
+#d#1Glass Card#-	#d#1Carta de vidrio#-
+#d#1Gold Card#-	#d#1Carta de oro#-
+#d#1Mult Card#-	#d#1Carta multi#-
+#d#1Steel Card#-	#d#1Carta de acero#-
+#d#1Stone Card#-	#d#1Carta de piedra#-
+#d#1Wild Card#-	#d#1Carta versátil#-
+#d#1Foil#- (#3+50#- Chips)	#d#1Laminada#- (#3+50#- fichas)
+#d#1Holographic#- (#2+10#- Mult)	#d#1Holográfica#- (#2+10#- multi)
+#d#1Polychrome#- (#1#cx1.5#- Mult)	#d#1Polícroma#- (#1#cx1.5#- multi)
+#d#1Negative#-	#d#1Negativa#-
+#e#1Common#-	#e#1Común#-
+#f#1Uncommon#-	#f#1Inusual#-
+#g#1Rare#-	#g#1Rara#-
+#d#1Legendary#-	#d#1Legendaria#-
+Unlocked from start	Desbloqueado desde el inicio
+extra $10	$10 extra
+$2/hand, $1/discard	$2/mano, $1/descarte
+no interest	sin interés
+-1 hand	-1 mano
+2 Fool cards	2 cartas El Loco
+Win with Red Deck	Gana con la baraja roja
+Win with Blue Deck	Gana con la baraja azul
+Win with Yellow Deck	Gana con la baraja amarilla
+Win with Green Deck	Gana con la baraja verde
+Win with Black Deck	Gana con la baraja negra
+Telescope effect	Efecto Telescope
+Start with Hex	Empieza con Hex
+No face cards	Sin figuras
+26 Spades	26 picas
+26 Hearts	26 corazones
+Start with Tarot Merchant,	Empieza con Tarot Merchant,
+and Overstock	y Overstock
+Double Tags	Double Tags
+not yet ported	aún no portado
+Balance Chips/Mult	Equilibra fichas/multi
+x2 Blind size	x2 tamaño de ciega
+Random ranks	Valores aleatorios
+and suits	y palos
+No special effects	Sin efectos especiales
+Active!	¡Activo!
+%d remaining	%d restantes
+Standard Packs	Sobres estándar
+Buffoon Packs	Sobres de comodines
++%g MULT	+%g MULTI
+x%g MULT	x%g MULTI
+AGAIN	¡OTRA VEZ!
+SELECT	SELECT
+#2+4#- Mult	#2+4#- multi
+All #5Flushes#- and #5Straights#-can be made with 4 cards	Los #5colores#-y las #5escaleras#- puedenhacerse con #54#- cartas
+Go up to #2-$20#- in debt	Adquiere hasta#2-20 $#- de deuda
+#c#1x4#- Mult every#56#- hands played#j	 X4  multi cada#56#- manos jugadas#j
+#51#- free #4Reroll#- per shop	#51#- #4cambio gratuito#-por tienda
+Each played #5Ace#-, #52#-, #53#-,#55#-, or #58#- gives#2+8#- Mult when scored	Cada #5as#-,#52#-, #53#-, #55#- u #58#- jugadootorga multi #2+8#- cuando anota
+Retrigger each played#52#-, #53#-, #54#-, or #55#-	Reactivacada #52#-, #53#-,#54#- o #55#- jugado
+Played #5Aces#- give#3+20#- Chips and#2+4#- Mult when scored	Los #5ases#- jugadosotorgan #3+20#- fichasy multi #2+4#-cuando anotan
+#2+1#- discardeach round	#2+1#- descartecada ronda
+#5Uncommon#- Jokerseach give #c#1x1.5#- Mult	Cada comodín #4inusual#-otorga multi #c#1 X1.5 #-
+#2+#j#- Mult#2-4#- Mult perround played	Multi #2+#j#-Multi #2-4#- por cadaronda jugada
+#c#1x#j#- Mult,loses #c#1x0.01#- Multper card discarded	Multi #c#1 X#j #-,pierde multi #c#1 X0.01 #-por cada #5carta#- descartada
+Each played #510#- or #54#-gives #3+10#- Chips and#2+4#- Mult when scored	Cada #510#- o #54#-jugado otorga #3+10#- fichasy multi #2+4#- cuando anota
+Played #5Kings#- and#5Queens#- each give#c#1x2#- Mult when scored	Los #5reyes#- y las#5reinas#- jugados otorganmulti #c#1 X2 #- cuando anotan,
+Enhances #52#- selectedcards to Mult Cards	Mejora #52 cartas#-seleccionadas a#5Mult Cards#-
+Enhances #52#- selectedcards to #5Bonus Cards#-	Mejora #52 cartas#-seleccionadas a#5Bonus Card#-
+Enhances #51#- selectedcard into a #5Wild Card#-	Mejora #51#- cartaseleccionada a#5Wild Card#-
+Enhances #51#- selectedcard into a #5Steel Card#-	Mejora #51#- cartaseleccionada a#5Steel Card#-
+Enhances #51#- selectedcard into a #5Glass Card#-	Mejora #51#- cartaseleccionada a#5Glass Card#-
+Destroys up to#52#- selected cards	Destruye hasta#52#- cartas seleccionadas
+Enhances #51#- selectedcard into a #5Gold Card#-	Mejora #51#- cartaseleccionada a#5Gold Card#-
+Enhances #51#- selectedcard into a #5Stone Card#-	Mejora #51#- cartaseleccionada a#5Stone Card#-
+Converts up to #53#-selected cardsto #5Diamonds#-	Convierte hasta#53#- cartas seleccionadasen Diamantes
+Converts up to #53#-selected cardsto #5Clubs#-	Convierte hasta#53#- cartas seleccionadasen Tréboles
+Converts up to #53#-selected cardsto #5Hearts#-	Convierte hasta#53#- cartas seleccionadasen Corazones
+Converts up to #53#-selected cardsto #5Spades#-	Convierte hasta#53#- cartas seleccionadasen Espadas
+#2-1#- Ante,#3-1#- hand each round	#5-1#- apuesta inicial,#3-1#- manocada ronda
+#2-1#- Ante,#2-1#- discard each round	#5-1#- apuesta inicial,#2-1#- descartecada ronda
+Upgrade a poker handby 3 levels	Aumenta #5a poker hand#-en #53 niveles#-
+Start with 0 discards	Comienza con 0 descartesComienza con0 descartes
+#2+0-23#- Mult	#2+0-23#- multi
+When #5Blind#- is selected, create #52#- #3Common#- #5Jokers#-	Al elegir una #5ciega#-,crea #52#- #5comodines#- #3comunes#-
+Creates up to#52#- random #6Tarot#- cards	Crea hasta#52#- cartas de #6Tarot#- aleatorias
+Add Foil, Holographicor Polychrome editionto #51#- selected card	Añade edición Laminada,Holográfica o Polícromaa #51#- carta seleccionada
+Rerolls cost anadditional #5$2#- less	Los cambios cuestan#5$2#- menos adicionales
+No repeat hand types	Sin repetir tipos de manoSin repetirtipos de mano
+Only one hand type this round	Solo un tipo de mano esta rondaSolo un tipo de manoesta ronda
+Always draw 3 cards after hand	Siempre roba 3 cartas tras la manoSiempre roba3 cartas
+Cards played this Ante debuffed	Cartas jugadas esta apuesta debilitadasCartas jugadas estaapuesta debilitadas
