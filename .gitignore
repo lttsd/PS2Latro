@@ -1,0 +1,6 @@
+Balatro.pak
+Balatro.exe
+*.elf
+*.o
+src/irx/
+*.local.txt
