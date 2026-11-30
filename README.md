@@ -1,4 +1,4 @@
-# Balatro for PS2 (unofficial fan port)
+# PS2Latro (unofficial fan port of balatro)
 
 A fan-made recreation of Balatro for the PlayStation 2, written in C with gsKit.
 It is not affiliated with LocalThunk or Playstack. It does not include any game assets:
